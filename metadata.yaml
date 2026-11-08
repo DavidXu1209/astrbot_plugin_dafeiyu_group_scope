@@ -1,0 +1,16 @@
+name: astrbot_plugin_dafeiyu_group_scope
+display_name: 群聊消息边界
+desc: |
+  只在配置好的完整群会话 ID 里、且被真实 @ 时才让消息继续进入 AstrBot，
+  其余群消息直接丢弃；群聊里会明确按多人语境回复，不套用私聊亲昵称呼和私人背景。
+version: 0.1.0
+author: David Xu
+repo: https://github.com/DavidXu1209/astrbot_plugin_dafeiyu_group_scope
+astrbot_version: ">=4.16.0"
+support_platforms:
+  - aiocqhttp
+tags:
+  - 群聊
+  - 消息过滤
+  - 权限边界
+  - QQ

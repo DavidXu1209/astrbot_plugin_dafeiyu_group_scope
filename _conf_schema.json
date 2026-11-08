@@ -1,0 +1,8 @@
+{
+  "group_sessions": {
+    "description": "允许直接 @ 回复的完整群会话 ID 列表",
+    "type": "list",
+    "default": [],
+    "hint": "每一项都必须是 AstrBot 的完整会话 ID（格式为 平台名:消息类型:群号，例如 aiocqhttp:GroupMessage:123456789），不能只填群号。列表为空时，所有群消息都会被丢弃；私聊不受影响。"
+  }
+}
