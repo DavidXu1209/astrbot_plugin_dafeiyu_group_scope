@@ -1,5 +1,7 @@
 # 群聊消息边界（astrbot_plugin_dafeiyu_group_scope）
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Engine](https://img.shields.io/badge/Engine-AstrBot-green) ![Platform](https://img.shields.io/badge/Platform-QQ-lightgrey) ![Plugin](https://img.shields.io/badge/Plugin-Group%20Scope-orange) ![License](https://img.shields.io/badge/License-MIT-yellow)
+
 一个 AstrBot 插件：**只在配置好的完整群会话 ID 里、并且被真实 @ 时**，群消息才继续交给 AstrBot 处理；其它群消息直接丢弃。同时在群聊回复里明确“这是多人对话”，不套用私聊的亲昵称呼和私人背景。
 
 - 插件名：`astrbot_plugin_dafeiyu_group_scope`
